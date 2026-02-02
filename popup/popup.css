@@ -1,0 +1,170 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 15px;
+  width: 280px;
+  background: #fff;
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+.container {
+  background: #fff;
+  border: 1px solid #000;
+  border-radius: 10px;
+}
+
+h2 {
+  margin: 0;
+  padding: 0;
+  padding-top: 10px;
+  color: #000;
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.grid {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("../icons/grid.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 90%;
+  aspect-ratio: 1 / 1;
+}
+
+.grid .box {
+  margin: 0;
+  padding: 15px;
+  width: 75%;
+  height: 75%;
+  border: 1px solid #000;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+}
+
+.grid .box .qr-box {
+  margin: 0;
+  padding: 0;
+}
+
+.small-text {
+  margin: 0;
+  padding: 0;
+  color: #000;
+  font-size: 12px;
+  font-weight: 400;
+  text-align: center;
+}
+
+.url-row {
+  margin: 0;
+  padding: 12px 10px;
+  color: #000;
+  font-size: 12px;
+  font-weight: 600;
+  word-break: break-all;
+  border-top: 1px solid #000;
+  background-color: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.url-text {
+  width: 85%;
+}
+
+.fallback-row {
+  margin: 0;
+  padding: 12px 10px;
+  border-top: 1px solid #000;
+}
+
+.fallback-row h4 {
+  margin: 0;
+  padding: 0;
+}
+
+.fallback-row input {
+  padding: 5px;
+  margin-top: 10px;
+  width: 100%;
+  border: 1px solid #000;
+}
+
+.fallback-row input:focus {
+  outline: none;
+  box-shadow: none;
+  border: 1px solid #000;
+}
+
+.fallback-row .buttons {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.fallback-row .buttons button {
+  padding: 6px 20px;
+  cursor: pointer;
+  border: 1px solid #000;
+  background: transparent;
+}
+
+.note-row {
+  margin: 0;
+  padding: 12px 10px;
+  color: #000;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid #000;
+}
+
+.icon-btn {
+  padding-top: 6px;
+  border: none;
+  cursor: pointer;
+  background: transparent;
+}
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 14px;
+  transform: translateX(-50%);
+  background: #111;
+  color: #fff;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+  max-width: 90%;
+  text-align: center;
+  z-index: 9999;
+}
+
+.toast.show {
+  opacity: 1;
+}
