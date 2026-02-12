@@ -1,4 +1,4 @@
-# 🚀 Localhost QR - Chrome Extension
+# Localhost QR - Chrome Extension
 
 > **Instantly test your local development sites on mobile devices with QR codes**
 
@@ -6,16 +6,16 @@ Generate QR codes for localhost URLs and test your websites on mobile/tablet dev
 
 ---
 
-## ✨ Features
+## Features
 
-- 🎯 **Smart URL Conversion** - Automatically converts `localhost`, `127.0.0.1`, and `0.0.0.0` to your LAN IP
-- 📱 **Instant QR Generation** - One-click QR code creation for any local development URL
-- 🔄 **Automatic IP Detection** - Uses WebRTC to detect your local network IP automatically
-- 💾 **Manual IP Fallback** - Save your IP manually if auto-detection doesn't work
-- 📋 **One-Click Copy** - Copy converted URL to clipboard instantly
-- ⚡ **Lightweight & Fast** - No external servers, works completely offline
-- 🎨 **Clean UI** - Modern, minimal interface with smooth interactions
-- 🔒 **Privacy First** - No data collection, no tracking, no external requests
+- **Smart URL Conversion** - Automatically converts `localhost`, `127.0.0.1`, and `0.0.0.0` to your LAN IP
+- **Instant QR Generation** - One-click QR code creation for any local development URL
+- **Automatic IP Detection** - Uses WebRTC to detect your local network IP automatically
+- **Manual IP Fallback** - Save your IP manually if auto-detection doesn't work
+- **One-Click Copy** - Copy converted URL to clipboard instantly
+- **Lightweight & Fast** - No external servers, works completely offline
+- **Clean UI** - Modern, minimal interface with smooth interactions
+- **Privacy First** - No data collection, no tracking, no external requests
 
 ---
 
@@ -28,7 +28,7 @@ Generate QR codes for localhost URLs and test your websites on mobile/tablet dev
 
 ---
 
-## 🛠️ Compatible With
+## Compatible With
 
 Works with **ALL** local development servers and frameworks:
 
@@ -53,14 +53,14 @@ Works with **ALL** local development servers and frameworks:
 ### Static Site Generators
 - Jekyll, Hugo, Eleventy, Hexo, MkDocs
 
-**And literally ANY localhost server on ANY port!** 🌟
+**And literally ANY localhost server on ANY port!**
 
 ---
 
-## 📦 Installation
+## Installation
 
 ### From Chrome Web Store (Recommended)
-1. Visit the [Chrome Web Store page](YOUR_CHROME_STORE_LINK_HERE)
+1. Visit the [Chrome Web Store page](https://chromewebstore.google.com/detail/nklgfgpbalclnmpagfhcpikdmeibobce)
 2. Click "Add to Chrome"
 3. Start using immediately!
 
@@ -79,11 +79,11 @@ Works with **ALL** local development servers and frameworks:
 
 5. Select the extension directory
 
-6. The extension is now installed! 🎉
+6. The extension is now installed!
 
 ---
 
-## 🚀 Usage
+## Usage
 
 ### Basic Usage
 
@@ -103,7 +103,7 @@ Works with **ALL** local development servers and frameworks:
 
 4. **Scan the QR code** with your mobile device camera
 
-5. **Done!** Your site opens on mobile 📱
+5. **Done!** Your site opens on mobile
 
 ### Manual IP Configuration
 
@@ -121,7 +121,7 @@ If automatic IP detection doesn't work:
 
 ---
 
-## 📋 Requirements
+## Requirements
 
 - **Chrome/Edge browser** (Chromium-based)
 - **Both devices on same Wi-Fi network** (PC and mobile)
@@ -140,25 +140,25 @@ If automatic IP detection doesn't work:
 
 ---
 
-## 🏗️ Project Structure
+## Project Structure
 
 ```
 localhost-qr/
-├── manifest.json          # Extension configuration
+├── manifest.json
 ├── popup/
-│   ├── popup.html        # Extension popup UI
-│   ├── popup.css         # Popup styling
-│   └── popup.js          # Main popup logic
+│   ├── popup.html
+│   ├── popup.css
+│   └── popup.js
 ├── scripts/
-│   ├── getActiveTabUrl.js    # Tab URL retrieval
-│   ├── ipResolver.js         # WebRTC IP detection
-│   ├── qrGenerator.js        # QR code generation
-│   ├── storage.js            # Chrome storage API
-│   └── urlConverter.js       # localhost → LAN IP conversion
+│   ├── getActiveTabUrl.js
+│   ├── ipResolver.js
+│   ├── qrGenerator.js
+│   ├── storage.js
+│   └── urlConverter.js
 ├── libs/
-│   └── qrcode.min.js     # QR code library
+│   └── qrcode.min.js
 ├── icons/
-│   ├── icon16.png        # Extension icons
+│   ├── icon16.png
 │   ├── icon48.png
 │   ├── icon128.png
 │   └── grid.png
@@ -167,7 +167,7 @@ localhost-qr/
 
 ---
 
-## 🔧 How It Works
+## How It Works
 
 ### Technical Overview
 
@@ -186,7 +186,7 @@ localhost-qr/
    - Example: `http://localhost:3000/admin?x=1` → `http://192.168.1.5:3000/admin?x=1`
 
 4. **QR Generation**
-   - Uses [QRCode.js](https://github.com/davidshimjs/qrcodejs) library
+   - Uses qrcode.min.js library
    - Generates QR code from converted URL
    - Handles errors for URLs that are too long
 
@@ -196,12 +196,11 @@ localhost-qr/
 
 ---
 
-## 🛡️ Privacy & Security
+## Privacy & Security
 
 - ✅ **No data collection** - Zero analytics, zero tracking
 - ✅ **No external servers** - Everything runs locally
 - ✅ **No network requests** - Works completely offline
-- ✅ **Open source** - Full transparency, audit the code yourself
 - ✅ **Minimal permissions** - Only uses necessary Chrome APIs
 
 ### Permissions Used
@@ -210,10 +209,11 @@ localhost-qr/
 |------------|---------|
 | `tabs` | Read current tab URL for QR generation |
 | `storage` | Save optional manual IP address locally |
+| `host_permissions` | Required to read URLs on web pages for QR generation |
 
 ---
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### QR Code Not Working
 
@@ -248,7 +248,7 @@ localhost-qr/
 
 ---
 
-## 💡 Use Cases
+## Use Cases
 
 ### For Developers
 - 🎯 Test responsive designs on real devices
@@ -270,7 +270,7 @@ localhost-qr/
 
 ---
 
-## ❓ FAQ
+## FAQ
 
 ### Does this work on mobile browsers?
 The extension itself is Chrome-only, but the QR codes work with **any mobile browser** (Safari, Chrome, Firefox, etc.) on **any mobile device** (iPhone, Android, iPad, tablets).
@@ -292,7 +292,7 @@ Absolutely! The extension doesn't collect, transmit, or store any data except th
 
 ---
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - [QRCode.js](https://github.com/davidshimjs/qrcodejs) - QR code generation library
 - [Google Fonts](https://fonts.google.com/) - Roboto font
@@ -304,29 +304,28 @@ Absolutely! The extension doesn't collect, transmit, or store any data except th
 ## 📧 Contact & Support
 
 - **Email:** localhostqr@gmail.com
-- **Chrome Web Store:** [Leave a review](YOUR_CHROME_STORE_LINK_HERE)
+- **Chrome Web Store:** [Leave a review](https://chrome.google.com/webstore/detail/nklgfgpbalclnmpagfhcpikdmeibobce)
 
 ---
 
-## ⭐ Show Your Support
+## Show Your Support
 
 If this extension helped you, please:
-- ⭐ Star this repository
-- 📝 Leave a review on [Chrome Web Store](YOUR_CHROME_STORE_LINK_HERE)
-- 🐦 Share on social media
-- 🤝 Contribute to the project
+- Star this repository
+- Leave a review on [Chrome Web Store](https://chrome.google.com/webstore/detail/nklgfgpbalclnmpagfhcpikdmeibobce)
+- Share on social media
 
 ---
 
 <div align="center">
 
-**Made with ❤️ by developers, for developers**
+**Made with ❤️ by a developer, for developers**
 
 </div>
 
 ---
 
-### 🎯 Pro Tips
+### Pro Tips
 
 **For React Developers:**
 ```bash
@@ -361,4 +360,4 @@ server.port=8080
 
 ---
 
-**Happy Testing! 🚀📱**
+**Happy Testing! 📱**
